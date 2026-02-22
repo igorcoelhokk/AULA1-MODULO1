@@ -1,0 +1,29 @@
+{
+  "name": "aula1-modulo1",
+  "version": "1.0.0",
+  "description": "atividade 1 de ppi ",
+  "keywords": [
+    "http",
+    "node",
+    "ppi"
+  ],
+  "homepage": "https://github.com/igorcoelhokk/AULA1-MODULO1#readme",
+  "bugs": {
+    "url": "https://github.com/igorcoelhokk/AULA1-MODULO1/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/igorcoelhokk/AULA1-MODULO1.git"
+  },
+  "license": "ISC",
+  "author": "Igor Gabriel Coelho",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
